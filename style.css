@@ -1,0 +1,123 @@
+/* General Styles */
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+}
+
+.card-title {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.card-description {
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+/* Form Elements */
+.form-group label {
+  color: #fff;
+  font-weight: bold;
+}
+
+.form-control,
+.form-select,
+.typeahead {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 0.5rem;
+}
+
+.form-control::placeholder,
+.typeahead::placeholder {
+  color: #777;
+}
+
+.form-control:focus,
+.form-select:focus,
+.typeahead:focus {
+  background-color: #444;
+  color: #fff;
+  border-color: #666;
+  outline: none;
+  box-shadow: none;
+}
+
+.form-check-label {
+  color: #fff;
+}
+
+.form-check-input {
+  background-color: #333;
+  border: 1px solid #555;
+}
+
+.form-check-input:checked {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+/* Select2 Plugin Styles */
+.select2-container--default .select2-selection--single,
+.select2-container--default .select2-selection--multiple {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 4px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow b,
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+  color: #fff;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+  background-color: #444;
+  border: none;
+  padding: 0.2rem 0.5rem;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice__remove {
+  color: #aaa;
+}
+
+/* Typeahead Styles */
+.typeahead {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+.typeahead:focus {
+  background-color: #444;
+  color: #fff;
+  border-color: #666;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #222;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #555;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}

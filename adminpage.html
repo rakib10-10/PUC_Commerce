@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <link rel="stylesheet" href="adminstyle.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Admin Dashboard</h1>
+        </header>
+        <nav class="sidebar">
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#orders">Orders</a></li>
+                <li><a href="#suppliers">Suppliers</a></li>
+                <li><a href="#settings">Settings</a></li>
+                <li><a href="#logout">Logout</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section id="dashboard">
+                <h2>Dashboard</h2>
+                <p>Welcome to the admin dashboard. Here you can manage products, orders, suppliers, and settings.</p>
+            </section>
+
+            <section id="products">
+                <h2>Products</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>T-Shirt</td>
+                            <td>$19.99</td>
+                            <td>Available</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Jeans</td>
+                            <td>$49.99</td>
+                            <td>Available</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <form>
+                    <h3>Add New Product</h3>
+                    <label for="product-name">Name:</label>
+                    <input type="text" id="product-name" name="product-name" required>
+                    <label for="product-price">Price:</label>
+                    <input type="number" step="0.01" id="product-price" name="product-price" required>
+                    <label for="product-status">Status:</label>
+                    <select id="product-status" name="product-status">
+                        <option value="available">Available</option>
+                        <option value="out of stock">Out of Stock</option>
+                    </select>
+                    <button type="submit">Add Product</button>
+                </form>
+            </section>
+
+            <section id="orders">
+                <h2>Orders</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>T-Shirt</td>
+                            <td>2</td>
+                            <td>Shipped</td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td>Jeans</td>
+                            <td>1</td>
+                            <td>Processing</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <form>
+                    <h3>Add New Order</h3>
+                    <label for="order-product">Product:</label>
+                    <input type="text" id="order-product" name="order-product" required>
+                    <label for="order-quantity">Quantity:</label>
+                    <input type="number" id="order-quantity" name="order-quantity" required>
+                    <label for="order-status">Status:</label>
+                    <select id="order-status" name="order-status">
+                        <option value="processing">Processing</option>
+                        <option value="shipped">Shipped</option>
+                    </select>
+                    <button type="submit">Add Order</button>
+                </form>
+            </section>
+
+            <section id="suppliers">
+                <h2>Suppliers</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Address</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>ABC Supplies</td>
+                            <td>123 Main St, Anytown, AN 12345</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>XYZ Distributors</td>
+                            <td>456 Elm St, Othertown, OT 67890</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <form>
+                    <h3>Add New Supplier</h3>
+                    <label for="supplier-name">Name:</label>
+                    <input type="text" id="supplier-name" name="supplier-name" required>
+                    <label for="supplier-address">Address:</label>
+                    <input type="text" id="supplier-address" name="supplier-address" required>
+                    <button type="submit">Add Supplier</button>
+                </form>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
